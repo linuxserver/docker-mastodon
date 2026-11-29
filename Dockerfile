@@ -18,17 +18,17 @@ RUN \
   apk add --no-cache \
     ffmpeg \
     file \
+    gmp \
+    libffi \
     libpq \
     libidn \
     nodejs \
-    ruby \
-    ruby-bundler \
-    ruby-rdoc \
     vips \
     vips-heif \
     yaml && \
   apk add --no-cache --virtual=build-dependencies \
     build-base \
+    crane \
     icu-dev \
     libidn-dev \
     libpq-dev \
@@ -37,7 +37,6 @@ RUN \
     linux-headers \
     npm \
     openssl-dev \
-    ruby-dev \
     vips-dev \
     yaml-dev && \
   echo "**** install mastodon ****" && \
@@ -52,6 +51,10 @@ RUN \
   tar xf \
     /tmp/mastodon.tar.gz -C \
     /app/www/ --strip-components=1 && \
+  echo "**** install ruby ****" && \
+  RUBY_VERSION=$(cat /app/www/.ruby-version) && \
+  ALPINE_VERSION=$(cat /etc/os-release | grep "VERSION_ID" | grep -oE "[[:digit:]]+.[[:digit:]]+") && \
+  crane export --platform linux/amd64 library/ruby:${RUBY_VERSION}-alpine${ALPINE_VERSION} - | tar -xv -C / usr/local/ && \
   cd /app/www && \
   bundle config set --local deployment 'true' && \
   bundle config set --local without 'development test exclude' && \
