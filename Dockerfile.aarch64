@@ -56,7 +56,7 @@ RUN \
   echo "**** install ruby ****" && \
   RUBY_VERSION=$(cat /app/www/.ruby-version) && \
   ALPINE_VERSION=$(cat /etc/os-release | grep "VERSION_ID" | grep -oE "[[:digit:]]+.[[:digit:]]+") && \
-  crane export --platform linux/amd64 library/ruby:${RUBY_VERSION}-alpine${ALPINE_VERSION} - | tar -xv -C / usr/local/ && \
+  crane export --platform linux/arm64 library/ruby:${RUBY_VERSION}-alpine${ALPINE_VERSION} - | tar -xv -C / usr/local/ && \
   cd /app/www && \
   bundle config set --local deployment 'true' && \
   bundle config set --local without 'development test exclude' && \
