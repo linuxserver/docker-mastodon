@@ -13,6 +13,20 @@ if [[ -f /app/www/tmp/pids/server.pid ]]; then
     rm /app/www/tmp/pids/server.pid
 fi
 
+if [[ -z "${ACTIVE_RECORD_ENCRYPTION_DETERMINISTIC_KEY}" ]] || [[ -z "${ACTIVE_RECORD_ENCRYPTION_KEY_DERIVATION_SALT}" ]] || [[ -z "${ACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY}" ]]; then
+# shellcheck disable=SC2016
+  echo 'Mastodon now requires that these variables are set:
+
+  - ACTIVE_RECORD_ENCRYPTION_DETERMINISTIC_KEY
+  - ACTIVE_RECORD_ENCRYPTION_KEY_DERIVATION_SALT
+  - ACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY
+
+Run `docker run --rm -it --entrypoint /bin/bash lscr.io/linuxserver/mastodon:develop generate-active-record`
+to generate new secrets, assign the environment variables, and recreate the container.
+  '
+  sleep infinity
+fi
+
 if [[ ! -L "/app/www/public/system" ]]; then
     rm -rf "/app/www/public/system"
     ln -s "/config/mastodon/public/system" "/app/www/public/system"
@@ -22,7 +36,7 @@ cd /app/www/ || exit 1
 
 # Don't run DB prep if this is a sidekiq-only container
 if [[ ${SIDEKIQ_ONLY,,} != "true" ]]; then
-    s6-setuidgid abc /usr/bin/bundle exec rails db:prepare
+    s6-setuidgid abc /usr/local/bin/bundle exec rails db:prepare
 fi
 
 if [[ ${NO_CHOWN,,} != "true" ]]; then
