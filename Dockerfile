@@ -11,7 +11,8 @@ LABEL maintainer="thespad"
 ENV RAILS_ENV="production" \
     NODE_ENV="production" \
     PATH="${PATH}:/app/www/bin" \
-    S6_STAGE2_HOOK="/init-hook"
+    S6_STAGE2_HOOK="/init-hook" \
+    MASTODON_USE_LIBVIPS="true"
 
 RUN \
   apk add --no-cache \
@@ -27,10 +28,8 @@ RUN \
     yaml && \
   apk add --no-cache --virtual=build-dependencies \
     build-base \
-    cargo \
-    gmp-dev \
+    crane \
     icu-dev \
-    libffi-dev \
     libidn-dev \
     libpq-dev \
     libxml2-dev \
@@ -39,8 +38,7 @@ RUN \
     npm \
     openssl-dev \
     vips-dev \
-    yaml-dev \
-    zlib-dev && \
+    yaml-dev && \
   echo "**** install mastodon ****" && \
   mkdir -p /app/www && \
   if [ -z ${MASTODON_VERSION+x} ]; then \
@@ -53,25 +51,10 @@ RUN \
   tar xf \
     /tmp/mastodon.tar.gz -C \
     /app/www/ --strip-components=1 && \
-  echo "**** build ruby ****" && \
+  echo "**** install ruby ****" && \
   RUBY_VERSION=$(cat /app/www/.ruby-version) && \
-  mkdir -p /tmp/ruby && \
-  curl -s -o \
-    /tmp/ruby.tar.gz -L \
-    "https://cache.ruby-lang.org/pub/ruby/${RUBY_VERSION%.*}/ruby-${RUBY_VERSION}.tar.gz" && \
-  tar xf \
-    /tmp/ruby.tar.gz -C \
-    /tmp/ruby --strip-components=1 && \
-  cd /tmp/ruby && \
-  curl -s -o \
-    /tmp/ruby/thread-stack-fix.patch -L \
-    "https://bugs.ruby-lang.org/attachments/download/7081/0001-thread_pthread.c-make-get_main_stack-portable-on-lin.patch" && \
-  patch -p1 -i thread-stack-fix.patch && \
-  ./configure \
-    --disable-install-doc \
-    --enable-shared && \
-  make -j"$(nproc)" && \
-  make install && \
+  ALPINE_VERSION=$(cat /etc/os-release | grep "VERSION_ID" | grep -oE "[[:digit:]]+.[[:digit:]]+") && \
+  crane export --platform linux/amd64 library/ruby:${RUBY_VERSION}-alpine${ALPINE_VERSION} - | tar -xv -C / usr/local/ && \
   cd /app/www && \
   bundle config set --local deployment 'true' && \
   bundle config set --local without 'development test exclude' && \
