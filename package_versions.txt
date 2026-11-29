@@ -15,6 +15,7 @@ NAME                                                    VERSION           TYPE
 @opentelemetry/api                                      1.9.1             npm                           
 @pinojs/redact                                          0.4.0             npm                           
 @rails/actiontext                                       8.1.401           npm                           
+abbrev                                                  0.1.2             gem                           
 accepts                                                 2.0.0             npm                           
 acl-libs                                                2.3.2-r1          apk                           
 action_text-trix                                        2.1.19            gem                           
@@ -71,14 +72,14 @@ aws-sdk-s3                                              1.235.0           gem
 aws-sigv4                                               1.12.1            gem                           
 azure-blob                                              0.5.9.1           gem                           
 base58                                                  0.2.3             gem                           
-base64                                                  0.3.0             gem                           
+base64                                                  0.3.0             gem           (+1 duplicate)  
 bash                                                    5.3.9-r1          apk                           
 bcp47_spec                                              0.2.1             gem                           
 bcrypt                                                  3.1.22            gem                           
-benchmark                                               0.4.0             gem                           
-benchmark                                               0.5.0             gem                           
+benchmark                                               0.5.0             gem           (+1 duplicate)  
 bidi-js                                                 1.0.3             npm                           
 bigdecimal                                              3.3.1             gem                           
+bigdecimal                                              4.0.1             gem                           
 bindata                                                 2.5.1             gem                           
 bintrees                                                1.0.2             npm                           
 bitflags                                                2.4.1             rust-crate                    
@@ -94,8 +95,8 @@ brotli-libs                                             1.2.1-r0          apk
 browser                                                 6.2.0             gem                           
 bubblewrap                                              0.12.0-r0         apk                           
 builder                                                 3.3.0             gem                           
-bundler                                                 2.6.9             gem                           
 bundler                                                 4.0.18            gem                           
+bundler                                                 4.0.20            gem                           
 busybox                                                 1.37.0-r31        apk                           
 busybox-binsh                                           1.37.0-r31        apk                           
 bytemuck                                                1.14.0            rust-crate                    
@@ -112,7 +113,6 @@ cbor                                                    0.5.10.3          gem
 cfg-if                                                  1.0.0             rust-crate                    
 cfg-if                                                  1.0.1             rust-crate                    
 cfitsio                                                 4.6.4-r0          apk                           
-cgi                                                     0.4.2             gem                           
 cgi                                                     0.5.2             gem                           
 cgif                                                    0.5.4-r0          apk                           
 charlock_holmes                                         0.7.9             gem                           
@@ -160,28 +160,29 @@ crossbeam-utils                                         0.8.16            rust-c
 crossbeam-utils                                         0.8.21            rust-crate                    
 css-tree                                                3.2.1             npm                           
 css_parser                                              3.3.0             gem                           
+csv                                                     3.3.5             gem                           
 csv                                                     3.3.6             gem                           
 curl                                                    8.23.0-r0         apk                           
 data-urls                                               7.0.0             npm                           
-date                                                    3.4.1             gem                           
-date                                                    3.5.1             gem                           
+date                                                    3.5.1             gem           (+1 duplicate)  
 dbus-libs                                               1.16.2-r2         apk                           
+debug                                                   1.11.1            gem                           
 debug                                                   4.4.3             npm                           
 decimal.js                                              10.6.0            npm                           
-delegate                                                0.4.0             gem                           
+delegate                                                0.6.1             gem                           
 denque                                                  2.1.0             npm                           
 depd                                                    2.0.0             npm                           
 devise                                                  5.0.4             gem                           
 devise-two-factor                                       6.4.0             gem                           
 did_you_mean                                            2.0.0             gem                           
-digest                                                  3.2.0             gem                           
+digest                                                  3.2.1             gem                           
 discard                                                 2.0.0             gem                           
 dolby_vision                                            3.3.2             rust-crate                    
 domain_name                                             0.6.20240107      gem                           
 doorkeeper                                              5.9.9             gem                           
 dotenv                                                  17.4.2            npm                           
 dotenv                                                  3.2.0             gem                           
-drb                                                     2.2.3             gem                           
+drb                                                     2.2.3             gem           (+1 duplicate)  
 dunder-proto                                            1.0.1             npm                           
 ee-first                                                1.1.1             npm                           
 either                                                  1.15.0            rust-crate                    
@@ -191,13 +192,12 @@ elasticsearch                                           8.19.3            gem
 elasticsearch-api                                       8.19.3            gem                           
 elasticsearch-dsl                                       0.1.10            gem                           
 encodeurl                                               2.0.0             npm                           
-english                                                 0.8.0             gem                           
+english                                                 0.8.1             gem                           
 entities                                                8.0.0             npm                           
 equator                                                 0.4.2             rust-crate                    
-erb                                                     4.0.4.1           gem                           
-erb                                                     6.0.7             gem                           
+erb                                                     6.0.7             gem           (+1 duplicate)  
 errno                                                   0.3.12            rust-crate                    
-error_highlight                                         0.7.0             gem                           
+error_highlight                                         0.7.2             gem                           
 erubi                                                   1.13.1            gem                           
 es-define-property                                      1.0.1             npm                           
 es-errors                                               1.3.0             npm                           
@@ -214,7 +214,7 @@ faraday-httpclient                                      2.0.2             gem
 faraday-net_http                                        3.4.4             gem                           
 fast_blank                                              1.0.1             gem                           
 fastimage                                               2.4.1             gem                           
-fcntl                                                   1.2.0             gem                           
+fcntl                                                   1.3.0             gem                           
 fern                                                    0.7.1             rust-crate                    
 ffi                                                     1.17.4            gem                           
 ffi-compiler                                            1.4.2             gem                           
@@ -227,9 +227,9 @@ ffmpeg-libavutil                                        8.1.3-r0          apk
 ffmpeg-libswresample                                    8.1.3-r0          apk                           
 ffmpeg-libswscale                                       8.1.3-r0          apk                           
 fftw-double-libs                                        3.3.11-r0         apk                           
-fiddle                                                  1.1.6             gem                           
+fiddle                                                  1.1.8             gem                           
 file                                                    5.47-r2           apk                           
-fileutils                                               1.7.3             gem                           
+fileutils                                               1.8.0             gem                           
 finalhandler                                            2.1.1             npm                           
 find                                                    0.2.0             gem                           
 findutils                                               4.10.0-r1         apk                           
@@ -238,8 +238,7 @@ fog-json                                                1.4.0             gem
 fog-openstack                                           1.1.5             gem                           
 fontconfig                                              2.17.1-r1         apk                           
 formatador                                              1.2.3             gem                           
-forwardable                                             1.3.3             gem                           
-forwardable                                             1.4.0             gem                           
+forwardable                                             1.4.0             gem           (+1 duplicate)  
 forwarded                                               0.2.0             npm                           
 freetype                                                2.14.3-r0         apk                           
 fresh                                                   2.0.0             npm                           
@@ -252,6 +251,7 @@ generator-function                                      2.0.1             npm
 get-caller-file                                         2.0.5             npm                           
 get-intrinsic                                           1.3.1             npm                           
 get-proto                                               1.0.1             npm                           
+getoptlong                                              0.2.1             gem                           
 getrandom                                               0.3.3             rust-crate                    
 git                                                     2.54.1-r0         apk                           
 git-init-template                                       2.54.1-r0         apk                           
@@ -295,15 +295,14 @@ imath                                                   3.2.2-r1          apk
 inherits                                                2.0.4             npm                           
 inline_svg                                              1.10.0            gem                           
 interpolate_name                                        0.2.4             rust-crate                    
-io-console                                              0.8.1             gem                           
-io-console                                              0.8.2             gem                           
+io-console                                              0.8.2             gem           (+1 duplicate)  
 io-nonblock                                             0.3.2             gem                           
-io-wait                                                 0.3.2             gem                           
+io-wait                                                 0.4.0             gem                           
 ioredis                                                 5.11.1            npm                           
-ipaddr                                                  1.2.7             gem                           
+ipaddr                                                  1.2.8             gem                           
 ipaddr                                                  1.2.9             gem                           
 ipaddr.js                                               1.9.1             npm                           
-irb                                                     1.14.3            gem                           
+irb                                                     1.16.0            gem                           
 irb                                                     1.18.0            gem                           
 is-potential-custom-element-name                        1.0.1             npm                           
 is-promise                                              4.0.0             npm                           
@@ -315,8 +314,8 @@ jd-paperclip-azure                                      3.0.0             gem
 jmespath                                                1.6.2             gem                           
 jq                                                      1.8.2-r0          apk                           
 jsdom                                                   30.0.1            npm                           
+json                                                    2.18.3            gem                           
 json                                                    2.21.2            gem                           
-json                                                    2.9.1             gem                           
 json-c                                                  0.18-r1           apk                           
 json-canonicalization                                   1.0.0             gem                           
 json-jwt                                                1.17.2            gem                           
@@ -359,7 +358,7 @@ libeconf                                                0.8.3-r0          apk
 libedit                                                 20260508.3.1-r1   apk                           
 libexif                                                 0.6.26-r0         apk                           
 libexpat                                                2.11.0-r0         apk                           
-libffi                                                  3.8.1-r0          apk                           
+libffi                                                  3.8.2-r0          apk                           
 libflac                                                 1.4.3-r2          apk                           
 libgcc                                                  15.2.0-r5         apk                           
 libglycin                                               2.1.5-r0          apk                           
@@ -407,7 +406,6 @@ libssh                                                  0.12.2-r0         apk
 libssl3                                                 3.5.9-r1          apk                           
 libstdc++                                               15.2.0-r5         apk                           
 libtheora                                               1.2.0-r1          apk                           
-libucontext                                             1.5.1-r0          apk                           
 libudfread                                              1.2.0-r1          apk                           
 libunibreak                                             6.1-r0            apk                           
 libunistring                                            1.4.2-r0          apk                           
@@ -438,8 +436,7 @@ linux-raw-sys                                           0.9.4             rust-c
 linzer                                                  0.8.0             gem                           
 llhttp-ffi                                              0.5.1             gem                           
 log                                                     0.4.27            rust-crate                    
-logger                                                  1.6.4             gem                           
-logger                                                  1.7.0             gem                           
+logger                                                  1.7.0             gem           (+1 duplicate)  
 lograge                                                 0.15.0            gem                           
 logrotate                                               3.22.0-r0         apk                           
 loofah                                                  2.25.3            gem                           
@@ -449,6 +446,7 @@ mail                                                    2.9.1             gem
 marcel                                                  1.2.1             gem                           
 mario-redis-lock                                        1.2.1             gem                           
 math-intrinsics                                         1.1.0             npm                           
+matrix                                                  0.4.3             gem                           
 maybe-rayon                                             0.1.1             rust-crate                    
 mbedtls3                                                3.6.8-r0          apk                           
 mdn-data                                                2.27.1            npm                           
@@ -462,6 +460,7 @@ mime-types                                              3.7.0             gem
 mime-types-data                                         3.2026.0701       gem                           
 mini_mime                                               1.1.5             gem                           
 minimal-lexical                                         0.2.1             rust-crate                    
+minitest                                                6.0.0             gem                           
 minitest                                                6.0.6             gem                           
 mpg123-libs                                             1.33.5-r0         apk                           
 ms                                                      2.1.3             npm                           
@@ -469,22 +468,24 @@ msgpack                                                 1.8.7             gem
 multi_json                                              1.21.1            gem                           
 musl                                                    1.2.6-r3          apk                           
 musl-utils                                              1.2.6-r3          apk                           
-mutex_m                                                 0.3.0             gem                           
+mutex_m                                                 0.3.0             gem           (+1 duplicate)  
 nano                                                    9.3-r0            apk                           
 ncurses-terminfo-base                                   6.6_p20260516-r0  apk                           
 negotiator                                              1.0.0             npm                           
-net-http                                                0.6.0             gem                           
-net-http                                                0.9.1             gem                           
+net-ftp                                                 0.3.9             gem                           
+net-http                                                0.9.1             gem           (+1 duplicate)  
+net-imap                                                0.6.4.1           gem                           
 net-imap                                                0.6.6             gem                           
 net-ldap                                                0.20.0            gem                           
-net-pop                                                 0.1.2             gem                           
+net-pop                                                 0.1.2             gem           (+1 duplicate)  
 net-protocol                                            0.2.2             gem           (+1 duplicate)  
-net-smtp                                                0.5.1             gem                           
+net-smtp                                                0.5.1             gem           (+1 duplicate)  
 netcat-openbsd                                          1.234.1-r0        apk                           
 new_debug_unreachable                                   1.0.6             rust-crate                    
 nghttp2-libs                                            1.70.0-r0         apk                           
 nginx                                                   1.30.8-r0         apk                           
 nio4r                                                   2.7.5             gem                           
+nkf                                                     0.2.0             gem                           
 nodejs                                                  24.22.3-r0        apk                           
 nokogiri                                                1.19.7            gem                           
 nom                                                     7.1.3             rust-crate                    
@@ -498,6 +499,7 @@ num-traits                                              0.2.19            rust-c
 numactl                                                 2.0.19-r0         apk                           
 object-assign                                           4.1.1             npm                           
 object-inspect                                          1.13.4            npm                           
+observer                                                0.1.2             gem                           
 omniauth                                                2.4.2             gem                           
 omniauth-cas                                            3.0.2             gem                           
 omniauth-rails_csrf_protection                          2.0.1             gem                           
@@ -517,9 +519,8 @@ openexr-libopenexr                                      3.4.15-r0         apk
 openexr-libopenexrcore                                  3.4.15-r0         apk                           
 openid_connect                                          2.5.0             gem                           
 openjpeg                                                2.5.4-r2          apk                           
-openssl                                                 3.3.3             gem                           
 openssl                                                 3.5.9-r1          apk                           
-openssl                                                 4.0.2             gem                           
+openssl                                                 4.0.2             gem           (+1 duplicate)  
 openssl-signature_algorithm                             1.3.0             gem                           
 opentelemetry-api                                       1.11.0            gem                           
 opentelemetry-common                                    0.25.1            gem                           
@@ -549,12 +550,11 @@ opentelemetry-instrumentation-sidekiq                   0.29.0            gem
 opentelemetry-registry                                  0.6.3             gem                           
 opentelemetry-sdk                                       1.13.0            gem                           
 opentelemetry-semantic_conventions                      1.43.0            gem                           
-optparse                                                0.6.0             gem                           
+optparse                                                0.8.1             gem                           
 opus                                                    1.6.1-r0          apk                           
 orc                                                     0.4.41-r0         apk                           
 orm_adapter                                             0.5.0             gem                           
-ostruct                                                 0.6.1             gem                           
-ostruct                                                 0.6.3             gem                           
+ostruct                                                 0.6.3             gem           (+1 duplicate)  
 ox                                                      2.14.28           gem                           
 pango                                                   1.57.1-r0         apk                           
 parse5                                                  8.0.1             npm                           
@@ -564,7 +564,6 @@ paste                                                   1.0.15            rust-c
 pastel                                                  0.8.0             gem                           
 pastey                                                  0.1.0             rust-crate                    
 path-to-regexp                                          8.4.2             npm                           
-pathname                                                0.4.0             gem                           
 pcre2                                                   10.49-r0          apk                           
 pg                                                      1.6.3             gem                           
 pg                                                      8.23.0            npm                           
@@ -602,13 +601,15 @@ postgres-array                                          2.0.0             npm
 postgres-bytea                                          1.0.1             npm                           
 postgres-date                                           1.0.7             npm                           
 postgres-interval                                       1.2.0             npm                           
-pp                                                      0.6.2             gem                           
+power_assert                                            3.0.1             gem                           
+pp                                                      0.6.3             gem                           
 pp                                                      0.6.4             gem                           
 ppv-lite86                                              0.2.21            rust-crate                    
 premailer                                               1.29.0            gem                           
 premailer-rails                                         1.12.0            gem                           
 prettyprint                                             0.2.0             gem           (+1 duplicate)  
-prism                                                   1.5.3             gem                           
+prime                                                   0.1.4             gem                           
+prism                                                   1.8.2             gem                           
 prism                                                   1.9.0             gem                           
 proc-macro2                                             1.0.95            rust-crate                    
 process-warning                                         5.1.0             npm                           
@@ -619,7 +620,7 @@ prometheus_exporter                                     2.3.1             gem
 propshaft                                               1.3.2             gem                           
 proxy-addr                                              2.0.7             npm                           
 pstore                                                  0.2.1             gem                           
-psych                                                   5.2.2             gem                           
+psych                                                   5.3.1             gem                           
 public_suffix                                           7.0.5             gem                           
 puma                                                    8.0.4             gem                           
 pundit                                                  2.5.2             gem                           
@@ -628,7 +629,7 @@ qs                                                      6.15.3            npm
 quick-format-unescaped                                  4.0.4             npm                           
 quote                                                   1.0.40            rust-crate                    
 raabro                                                  1.5.0             gem                           
-racc                                                    1.8.1             gem                           
+racc                                                    1.8.1             gem           (+1 duplicate)  
 rack                                                    3.2.8             gem                           
 rack-attack                                             6.8.0             gem                           
 rack-cors                                               3.0.0             gem                           
@@ -645,6 +646,7 @@ rails-html-sanitizer                                    1.7.2             gem
 rails-i18n                                              8.1.0             gem                           
 railties                                                8.1.4.1           gem                           
 rainbow                                                 3.1.1             gem                           
+rake                                                    13.3.1            gem                           
 rake                                                    13.4.2            gem                           
 rand                                                    0.9.1             rust-crate                    
 rand_chacha                                             0.9.0             rust-crate                    
@@ -657,10 +659,11 @@ rayon                                                   1.10.0            rust-c
 rayon                                                   1.8.0             rust-crate                    
 rayon-core                                              1.12.0            rust-crate                    
 rayon-core                                              1.12.1            rust-crate                    
+rbs                                                     3.10.0            gem                           
 rbs                                                     4.1.3             gem                           
 rdf                                                     3.3.4             gem                           
 rdf-normalize                                           0.7.0             gem                           
-rdoc                                                    6.14.0            gem                           
+rdoc                                                    7.0.4             gem                           
 rdoc                                                    8.0.0             gem                           
 readline                                                0.0.4             gem           (+1 duplicate)  
 readline                                                8.3.3-r1          apk                           
@@ -671,23 +674,24 @@ redis                                                   5.4.1             gem
 redis-client                                            0.30.1            gem                           
 redis-errors                                            1.2.0             npm                           
 redis-parser                                            3.0.0             npm                           
-reline                                                  0.6.0             gem                           
+reline                                                  0.6.3             gem                           
 reline                                                  0.7.0             gem                           
+repl_type_completor                                     0.1.12            gem                           
 request_store                                           1.7.0             gem                           
 require-from-string                                     2.0.2             npm                           
 resolv                                                  0.7.2             gem                           
+resolv-replace                                          0.1.1             gem                           
 responders                                              3.2.0             gem                           
-rexml                                                   3.4.4             gem                           
+rexml                                                   3.4.4             gem           (+1 duplicate)  
 rgb                                                     0.8.36            rust-crate                    
+rinda                                                   0.2.0             gem                           
 rotp                                                    6.3.0             gem                           
 router                                                  2.2.0             npm                           
 rqrcode                                                 3.2.0             gem                           
 rqrcode_core                                            2.1.0             gem                           
-ruby                                                    3.4.13-r0         apk                           
-ruby-bundler                                            2.6.9-r0          apk                           
-ruby-libs                                               3.4.13-r0         apk                           
+rss                                                     0.3.2             gem                           
+ruby                                                    4.0.10            binary                        
 ruby-progressbar                                        1.13.0            gem                           
-ruby-rdoc                                               3.4.13-r0         apk                           
 ruby-saml                                               1.18.1            gem                           
 ruby-vips                                               2.3.0             gem                           
 ruby2_keywords                                          0.0.5             gem                           
@@ -707,7 +711,6 @@ securerandom                                            0.4.1             gem   
 send                                                    1.2.1             npm                           
 serd-libs                                               0.32.8-r0         apk                           
 serve-static                                            2.2.1             npm                           
-set                                                     1.1.1             gem                           
 setprototypeof                                          1.2.0             npm                           
 shaderc                                                 2026.1-r0         apk                           
 shadow                                                  4.18.0-r1         apk                           
@@ -746,13 +749,14 @@ standard-as-callback                                    2.1.0             npm
 starry                                                  0.2.0             gem                           
 statuses                                                2.0.2             npm                           
 stoplight                                               5.8.2             gem                           
-stringio                                                3.1.2             gem                           
+stringio                                                3.2.0             gem                           
 strong_migrations                                       2.8.0             gem                           
-strscan                                                 3.1.2             gem                           
+strscan                                                 3.1.6             gem                           
 swd                                                     2.0.3             gem                           
 symbol-tree                                             3.2.4             npm                           
 syn                                                     2.0.102           rust-crate                    
 syntax_suggest                                          2.0.3             gem                           
+syslog                                                  0.3.0             gem                           
 tap                                                     1.0.1             rust-crate                    
 tdb-libs                                                1.4.15-r1         apk                           
 tdigest                                                 0.1.2             npm                           
@@ -760,6 +764,7 @@ tempfile                                                0.3.1             gem
 temple                                                  0.10.6            gem                           
 terminal_size                                           0.4.2             rust-crate                    
 terrapin                                                1.1.1             gem                           
+test-unit                                               3.7.5             gem                           
 thiserror                                               1.0.69            rust-crate                    
 thiserror                                               2.0.12            rust-crate                    
 thor                                                    1.5.0             gem                           
@@ -767,8 +772,8 @@ thread-stream                                           4.2.0             npm
 thread_local                                            1.1.7             rust-crate                    
 tiff                                                    4.7.2-r0          apk                           
 tilt                                                    2.8.0             gem                           
-time                                                    0.4.1             gem                           
-timeout                                                 0.4.3             gem                           
+time                                                    0.4.2             gem                           
+timeout                                                 0.6.0             gem                           
 timeout                                                 0.6.1             gem                           
 tinyvec                                                 1.9.0             rust-crate                    
 tldts                                                   7.4.10            npm                           
@@ -787,6 +792,7 @@ tty-reader                                              0.9.0             gem
 tty-screen                                              0.8.2             gem                           
 twitter-text                                            3.1.0             gem                           
 type-is                                                 2.1.0             npm                           
+typeprof                                                0.31.1            gem                           
 tzdata                                                  2026f-r0          apk                           
 tzinfo                                                  2.0.6             gem                           
 tzinfo-data                                             1.2026.3          gem                           
@@ -797,8 +803,7 @@ unf_ext                                                 0.0.9.1           gem
 unicode-ident                                           1.0.18            rust-crate                    
 unicode-width                                           0.2.1             rust-crate                    
 unpipe                                                  1.0.0             npm                           
-uri                                                     1.0.4             gem                           
-uri                                                     1.1.1             gem                           
+uri                                                     1.1.1             gem           (+1 duplicate)  
 useragent                                               0.16.11           gem                           
 utf8parse                                               0.2.2             rust-crate                    
 utmps-libs                                              0.1.3.3-r0        apk                           
@@ -815,7 +820,7 @@ vulkan-loader                                           1.4.347-r0        apk
 w3c-xmlserializer                                       5.0.0             npm                           
 warden                                                  1.2.9             gem                           
 wayland-libs-client                                     1.25.0-r0         apk                           
-weakref                                                 0.1.3             gem                           
+weakref                                                 0.1.4             gem                           
 webauthn                                                3.4.3             gem                           
 webfinger                                               2.1.3             gem                           
 webidl-conversions                                      8.0.1             npm                           
