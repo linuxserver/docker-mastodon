@@ -85,6 +85,12 @@ We support all of the official [environment variables](https://docs.joinmastodon
 
 For more information check out the [mastodon documentation](https://docs.joinmastodon.org/).
 
+### Upgrade from 4.7 to 5.0
+
+* Stop your running 4.7 container and pull the new image, make sure the DB and Redis are still running
+* Run `docker compose run --rm -e SKIP_POST_DEPLOYMENT_MIGRATIONS=true --entrypoint /bin/bash mastodon migrate`
+* Once the migrations are complete, start the Mastodon container as normal
+
 ### Running separate sidekiq instances
 
 It is currently only supported to run a single queue per container instance *or* all queues in a single container instance.
@@ -435,6 +441,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **03.12.26:** - Add migration helper for major version upgrades.
 * **29.11.26:** - Fetch Ruby from library image to match the version required by upstream.
 * **05.07.26:** - Rebase to Alpine 3.24.
 * **21.10.25:** - Add prometheus exporter support.
