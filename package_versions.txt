@@ -740,7 +740,7 @@ soxr                                                    0.1.3-r7          apk
 speexdsp                                                1.2.1-r2          apk                           
 spirv-tools                                             1.4.341.0-r0      apk                           
 split2                                                  4.2.0             npm                           
-sqlite-libs                                             3.54.1-r0         apk                           
+sqlite-libs                                             3.54.1-r1         apk                           
 sratom                                                  0.6.20-r0         apk                           
 ssl_client                                              1.37.0-r32        apk                           
 ssrf_filter                                             1.6.0             gem                           
