@@ -248,7 +248,7 @@ getoptlong                                              0.2.1             gem
 getrandom                                               0.3.3             rust-crate                    
 git                                                     2.54.1-r0         apk                           
 git-init-template                                       2.54.1-r0         apk                           
-glib                                                    2.88.4-r0         apk                           
+glib                                                    2.88.4-r1         apk                           
 globalid                                                1.4.0             gem                           
 glslang-libs                                            1.4.341.0-r0      apk                           
 glycin-image-rs                                         2.1.5-r0          apk                           
